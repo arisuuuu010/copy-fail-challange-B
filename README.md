@@ -139,3 +139,8 @@ Esta v2 incorpora los siguientes fixes respecto a la v1:
 
 Respuestas 
 uname -r nos ayuda a ver que tipo de version tenemos, ya que la 6.12 es la que tiene fallos
+hito 1 confirmado
+=== HITO 1: KERNEL VULNERABLE CONFIRMADO ===
+Fecha: Mon May 11 13:39:12 UTC 2026
+Hostname: copy-fail-arisuuuu010
+Kernel: 6.12.0 eso me aparece al mommento de resolver el hito 1

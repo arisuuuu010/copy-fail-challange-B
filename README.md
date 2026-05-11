@@ -144,3 +144,14 @@ hito 1 confirmado
 Fecha: Mon May 11 13:39:12 UTC 2026
 Hostname: copy-fail-arisuuuu010
 Kernel: 6.12.0 eso me aparece al mommento de resolver el hito 1
+HITO 2: EXPLOIT EXITOSO ===
+Fecha: Mon May 11 13:50:33 UTC 2026
+Hostname: codespaces-463af9
+Identidad POST-exploit: uid=0(root) gid=0(root) groups=0(root)
+Kernel: 6.8.0-1044-azure
+SHA256 del exploit usado:
+a567d09b15f6e4440e70c9f2aa8edec8ed59f53301952df05c719aa3911687f9  copy_fail_exp.py
+
+--- Salida del exploit ---
+# id
+uid=0(root) gid=0(root) groups=0(root)
